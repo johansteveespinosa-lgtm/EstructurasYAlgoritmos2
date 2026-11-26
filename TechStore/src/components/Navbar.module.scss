@@ -1,0 +1,122 @@
+﻿.banner {
+    text-align: center;
+    padding: 6px 12px;
+    background: #162B40;
+    color: var(--accent);
+    font-size: 13px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 29px;
+    font-weight: 800;
+    white-space: nowrap;
+
+    span { color: var(--accent); }
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 12px;
+    background: var(--surface);
+    color: var(--text-secondary);
+    border-radius: 9px;
+    padding: 0 16px;
+
+    input {
+        width: 100%;
+        background: transparent;
+        border: none;
+        padding: 14px 0;
+    }
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+
+    a {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+
+        &:hover { color: var(--accent); }
+    }
+}
+
+.menu {
+    display: none;
+    background: transparent;
+    color: var(--text);
+}
+
+@media (max-width: 1000px) {
+    .navbar { flex-wrap: wrap; gap: 16px; }
+    .menu { display: block; margin-left: auto; }
+    .search { order: 3; flex-basis: 100%; }
+    .links { display: none; }
+    .open {
+        display: flex;
+        flex-basis: 100%;
+        flex-wrap: wrap;
+        order: 4;
+    }
+}
+.search {
+    position: relative;
+}
+
+.suggestions {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 12px 30px #0005;
+    overflow: hidden;
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 15px;
+        color: var(--text);
+        border-bottom: 1px solid var(--border);
+
+        &:hover { background: var(--surface-secondary); }
+    }
+
+    strong {
+        color: var(--accent);
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    p { padding: 15px; }
+}
+.cartCount {
+    background: var(--primary);
+    color: white;
+    min-width: 23px;
+    height: 23px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+}

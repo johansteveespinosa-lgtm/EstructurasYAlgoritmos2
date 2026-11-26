@@ -1,0 +1,119 @@
+﻿.card {
+    background: var(--surface);
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+    height: 100%;
+    transition: transform .2s, border-color .2s, box-shadow .2s;
+
+    &:hover {
+        transform: translateY(-5px);
+        border-color: #2563EB;
+        box-shadow: 0 12px 30px #00000030;
+    }
+
+    > a {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+}
+
+.image {
+    position: relative;
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #172B46, #0D1B2D);
+    color: var(--accent);
+    border-radius: 10px;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 12px;
+        transition: transform .3s;
+    }
+
+    &:hover img {
+        transform: scale(1.05);
+    }
+}
+
+.featured {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #2563EB;
+    color: white;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.content {
+    padding: 16px 5px 5px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    h3 {
+        font-size: 17px;
+        margin: 9px 0;
+    }
+
+    p {
+        font-size: 13px;
+        color: var(--text-secondary);
+        line-height: 1.6;
+        min-height: 42px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        margin-bottom: 15px;
+    }
+
+    strong {
+        display: block;
+        font-size: 23px;
+        margin-top: auto;
+    }
+}
+
+.stock {
+    color: #34D399;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.soldOut {
+    color: #F87171;
+}
+
+.details {
+    margin-top: 16px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #2563EB;
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .card { padding: 8px; }
+    .image { height: 140px; }
+    .content strong { font-size: 18px; }
+    .content h3 { font-size: 14px; }
+    .content p { font-size: 12px; }
+    .details { padding: 10px 5px; font-size: 12px; }
+}
