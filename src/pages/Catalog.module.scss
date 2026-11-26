@@ -1,0 +1,137 @@
+﻿.catalog {
+    padding-top: 35px;
+
+    h1 {
+        font-size: clamp(28px, 3vw, 39px);
+        margin: 22px 0 8px;
+    }
+}
+
+.breadcrumb {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 245px minmax(0, 1fr);
+    gap: 28px;
+    margin-top: 40px;
+}
+
+.filters {
+    background: var(--surface);
+    border-radius: 13px;
+    padding: 22px;
+    align-self: start;
+
+    h3 {
+        font-size: 15px;
+        margin: 28px 0 18px;
+    }
+}
+
+.filterHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    h2 { font-size: 21px; }
+
+    button {
+        background: transparent;
+        color: var(--accent);
+        font-size: 13px;
+    }
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+    font-size: 14px;
+    cursor: pointer;
+
+    input { accent-color: var(--primary); }
+}
+
+.range {
+    width: 100%;
+    padding: 0;
+    accent-color: var(--accent);
+}
+
+.priceRange {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+
+    select {
+        background: var(--surface);
+        min-width: 220px;
+    }
+}
+
+.query {
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 35px;
+
+    button {
+        background: var(--surface);
+        color: var(--text);
+        border-radius: 9px;
+        width: 45px;
+        height: 45px;
+    }
+
+    .active { background: var(--primary); }
+}
+
+.mobileFilter { display: none; }
+
+@media (max-width: 1000px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+    .layout { grid-template-columns: 1fr; }
+    .filters { display: none; }
+    .open { display: block; }
+
+    .mobileFilter {
+        display: block;
+        background: var(--surface);
+        color: var(--text);
+        padding: 12px;
+        border-radius: 8px;
+    }
+
+    .toolbar { flex-wrap: wrap; }
+    .toolbar select { min-width: 0; }
+    .grid { gap: 12px; }
+}

@@ -1,0 +1,130 @@
+﻿.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding-top: 55px;
+    padding-bottom: 25px;
+    align-items: start;
+}
+
+.promotion {
+    background: var(--surface-secondary);
+    border-radius: 18px;
+    padding: 40px;
+
+    > span {
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    h1 {
+        font-size: clamp(30px, 3.5vw, 48px);
+        line-height: 1.25;
+        margin: 28px 0;
+    }
+
+    p {
+        color: var(--text-secondary);
+        font-size: 18px;
+    }
+}
+
+.illustration {
+    margin-top: 35px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(ellipse, #164C80, #0D2036 75%);
+    color: var(--accent);
+    border-radius: 12px;
+}
+
+.panel {
+    background: var(--surface);
+    border-radius: 18px;
+    padding: 40px;
+
+    h2 {
+        font-size: 29px;
+        margin-bottom: 12px;
+    }
+
+    > p {
+        color: var(--text-secondary);
+        margin-bottom: 25px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        margin-top: 30px;
+    }
+
+    label {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 14px;
+    }
+
+    input { width: 100%; }
+
+    small {
+        color: var(--text-secondary);
+    }
+
+    form > button {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    a { color: var(--accent); }
+}
+
+.password {
+    display: flex;
+    position: relative;
+
+    input { padding-right: 85px; }
+
+    button {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: transparent;
+        color: var(--accent);
+        font-size: 13px;
+    }
+}
+
+.bottom {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--text-secondary);
+}
+
+.error {
+    background: #EF444415;
+    color: #FCA5A5;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.success {
+    background: #34D39915;
+    color: var(--success);
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+    .layout { grid-template-columns: 1fr; gap: 20px; }
+    .promotion { display: none; }
+    .panel { padding: 25px; }
+}
