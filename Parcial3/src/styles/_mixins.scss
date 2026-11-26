@@ -1,0 +1,23 @@
+﻿@use "variables" as v;
+
+@mixin panel {
+  background: v.$surface;
+  border-radius: v.$radius;
+  padding: 24px;
+  border: 1px solid #303030;
+}
+
+@mixin button {
+  background: v.$primary;
+  color: #121212;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+
+  &:hover {
+    background: #55ed8b;
+  }
+}
